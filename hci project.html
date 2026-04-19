@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Glow Beauty Studio</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            background-color: #fdf6f0;
+        }
+
+        header {
+            background: #f8e1d4;
+            padding: 15px;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        nav a {
+            margin: 10px;
+            text-decoration: none;
+            color: black;
+            font-weight: bold;
+        }
+
+        .hero {
+            height: 90vh;
+            background: linear-gradient(to right, #f8e1d4, #fceae6);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        .hero h1 {
+            color: #b76e79;
+            font-size: 45px;
+        }
+
+        .btn {
+            padding: 10px 20px;
+            background: #b76e79;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        section {
+            padding: 50px;
+            text-align: center;
+        }
+
+        .card {
+            display: inline-block;
+            width: 200px;
+            margin: 15px;
+            padding: 20px;
+            background: white;
+            box-shadow: 0px 2px 8px rgba(0,0,0,0.2);
+            border-radius: 10px;
+        }
+
+        img {
+            width: 200px;
+            margin: 10px;
+        }
+
+        input, select {
+            width: 60%;
+            padding: 10px;
+            margin: 10px;
+        }
+
+        footer {
+            background: #f8e1d4;
+            padding: 10px;
+        }
+    </style>
+
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header>
+    <h2>Glow Beauty</h2>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#booking">Booking</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- HOME -->
+<section id="home" class="hero">
+    <div>
+        <h1>Enhance Your Beauty</h1>
+        <p>Professional Makeup Studio</p>
+        <a href="#booking"><button class="btn">Book Now</button></a>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+    <h2>About Us</h2>
+    <p>We provide professional makeup, hair, nails and skincare services with premium quality.</p>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+    <h2>Our Services</h2>
+
+    <div class="card">Bridal Makeup</div>
+    <div class="card">Hair Styling</div>
+    <div class="card">Nail Art</div>
+    <div class="card">Facials</div>
+</section>
+
+<!-- PORTFOLIO -->
+<section id="portfolio">
+    <h2>Our Work</h2>
+
+    <img src="https://via.placeholder.com/200">
+    <img src="https://via.placeholder.com/200">
+    <img src="https://via.placeholder.com/200">
+</section>
+
+<!-- BOOKING -->
+<section id="booking">
+    <h2>Book Appointment</h2>
+
+    <form>
+        <input type="text" placeholder="Name"><br>
+        <input type="email" placeholder="Email"><br>
+
+        <select>
+            <option>Select Service</option>
+            <option>Makeup</option>
+            <option>Hair</option>
+            <option>Nails</option>
+        </select><br>
+
+        <input type="date"><br>
+        <input type="time"><br>
+
+        <button class="btn">Submit</button>
+    </form>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+    <h2>Contact Us</h2>
+
+    <p>Email: glowbeauty@gmail.com</p>
+    <p>Phone: 9876543210</p>
+    <p>Instagram | WhatsApp</p>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 Glow Beauty Studio</p>
+</footer>
+
+</body>
+</html>
